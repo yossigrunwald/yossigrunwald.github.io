@@ -662,7 +662,7 @@ export function tallyDigits() {
 
 // ---------- live: three small screens in a row. A browser window, an Android phone, an iPhone wearing a tag ----------
 // Origin = the middle of the row's front edge. lit: how many are showing the app (0, 1 = the browser, 2 = the browser
-// and the Android phone). The iPhone never lights: it wears a paper tag on a loop of twine (tag = its words).
+// and both phones). With a tag (its words) the iPhone stays dark and wears it on a loop of twine; with none it lights with the Android phone.
 export function liveScreens(lit, tag) {
   const K = '#2A2D31', K2 = '#1B1D20', OFF = '#0E161A';
   const app = (g, x, y, w, h, bar) => {                              // the app, as bars: a gold header with its tick, rows under it
@@ -712,9 +712,9 @@ export function liveScreens(lit, tag) {
     box(-5, -13, 10, 9, 0, 30, K, K2, { hl: 0 }), box(37, -13, 10, 9, 0, 30, K, K2, { hl: 0 }),     // a kickstand block behind each phone
     face(-82, -5, 68, 48, K, { lift: 12, r: 3, det: browser, sz: 50, sd: 4 }),
     face(-16, -2, 32, 58, PAL.ink, { r: 5, det: phone(lit >= 2, false), sz: 40, sd: 4 }),
-    face(26, -2, 32, 58, PAL.ink, { r: 6.5, det: phone(false, true), sz: 40, sd: 4 }),
+    face(26, -2, 32, 58, PAL.ink, { r: 6.5, det: phone(!tag && lit >= 2, true), sz: 40, sd: 4 }),
     { path: () => { }, b: [58, -4, 122, 2], z0: 0, z1: 100, top: 'rgba(0,0,0,0)', side: null, hl: 0, ns: 1 },      // room for the tag
-    decal(tagged)
+    ...(tag ? [decal(tagged)] : [])
   ]);
 }
 

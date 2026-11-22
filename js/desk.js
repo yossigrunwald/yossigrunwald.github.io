@@ -464,10 +464,10 @@ function buildScale() {
 const totalOf = f => +((f.line.textContent.match(/\d[\d,]*/) || ['0'])[0].replace(/,/g, ''));
 
 // ---------- live: three small screens in a row. A browser window, an Android phone, an iPhone wearing a tag ----------
-// Found, the browser lights, then the Android phone. The iPhone stays dark under its tag. f.lit: 0..2
+// Found, the browser lights, then both phones (the iPhone app is on the App Store since 2026-11-22). f.lit: 0..2
 function buildLive() {
   const f = S.byId.live; if (!f || !f.live) return;
-  const x = f.x, y = f.y, tag = f.q('[data-tag]').textContent.trim();
+  const x = f.x, y = f.y, tg = f.q('[data-tag]'), tag = tg ? tg.textContent.trim() : '';      // no tag: the iPhone lights with the Android phone
   spr.live = [0, 1, 2].map(n => art.keep(() => da.liveScreens(n, tag), x, y));
   f.prop = prop({
     // (its collider comes 9 units forward of the screens' feet, so the van's nose stops at the row and not on the browser window; 45 are left to the mug)
