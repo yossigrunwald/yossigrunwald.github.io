@@ -111,6 +111,7 @@ html{color-scheme:dark}body{font-family:Poppins,system-ui,sans-serif}.big,#intro
 .r.bad b{color:#FF8A7A}.r.good b{color:#5BD6A4}.r.one{grid-template-columns:1fr}.r.l3 em:empty{display:none}.lab.key.red{background:#D93A30}.lab.key.green{background:#1E8A63}
 @media (max-width:820px) and (min-height:601px) and (max-height:740px) and (max-aspect-ratio:1/1){body:not(.intro) #map{height:clamp(200px,38svh,284px)}}
 @media (max-width:820px) and (min-height:601px) and (max-height:655px) and (max-aspect-ratio:1/1){body.end:not(.intro) #map{height:200px}}
+.r.bad em{color:#FF8A7A}.r.good em{color:#5BD6A4}
 
 /* the second page: what else, and what is already built */
 #more{background:#1C2120;color:#fff;padding:clamp(64px,8vw,120px) 44px clamp(72px,8vw,120px);border-top:1px solid #2E3735}
@@ -137,34 +138,23 @@ html{color-scheme:dark}body{font-family:Poppins,system-ui,sans-serif}.big,#intro
 #more .fh{color:#B9C0C4;font-weight:600;font-size:16px;padding-bottom:14px}#more .fr{border-top:1px solid #3A4644;padding:22px 0;align-items:baseline}#more .fr:last-child{border-bottom:1px solid #3A4644}
 #more .fr h3{margin:0;font-size:26px;color:#7FB0FF}#more .fr p{font-size:19px;color:#fff;max-width:52ch}
 @media (max-width:640px){#more .fh{display:none}#more .fr{grid-template-columns:1fr;gap:5px;padding:16px 0}#more .fr h3{margin:0;font-size:20px}#more .fr p{font-size:17px}}
+/* one real thing, not a list */
+#more .one-real{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:center}#more .one-real h2{margin-bottom:20px}#more .one-real p{font-size:19px;margin-bottom:14px}#more .one-real a:not(.pic){display:inline-block;margin-top:6px;color:#7FB0FF;font-weight:600;text-decoration-thickness:2px;text-underline-offset:5px}
+@media (max-width:820px){#more .one-real{grid-template-columns:1fr;gap:26px}#more .one-real p{font-size:17px}}
 </style></head><body class="intro">
 <div id="stage"><div id="map" aria-hidden="true"><div id="veil"></div><div id="labs"></div><div id="hint"></div></div>
-<div class="top"><span>Yossi Grunwald, for Klyne &amp; Co</span><span>The bugs here are examples.</span></div>
-<div id="intro"><h1 class="big">Hi, I’m Yossi.<br><em>This is how I work.</em></h1><p>One idea, three AI helpers, and me in the middle of it.</p><div class="begin"><button id="pl"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12.5-7.5z"/></svg>Start the demo</button><small>Half a minute, with sound</small></div></div>
+<div class="top"><span>Yossi Grunwald, for Klyne &amp; Co</span><span>This is an example.</span></div>
+<div id="intro"><h1 class="big">Hi, I’m Yossi.<br><em>Say I work for you.</em></h1><p>A client says something is broken. Here’s what I do.</p><div class="begin"><button id="pl"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12.5-7.5z"/></svg>Start the demo</button><small>Half a minute, with sound</small></div></div>
 <div id="panel"><div class="hd"><div id="clock" class="big" aria-hidden="true"></div><h2 id="h" class="big" aria-live="polite"></h2></div><div id="body"></div></div>
 <button id="snd" aria-label="Turn sound on"></button>
 <div id="bar"><button id="pp" aria-label="Pause"></button></div></div>
-<section id="more"><div class="wrap">
-<h2 id="fit">Why I’m a good fit</h2>
-<div class="fit"><div class="fh"><span>What you need</span><span>Where I’ve done it</span></div>
-<div class="fr rv"><h3>Fix bugs</h3><p>I run Workeey, a live app that real people use. When something breaks, I’m the one who finds it and fixes it.</p></div>
-<div class="fr rv"><h3>Set up automations</h3><p>I connected Workeey to QuickBooks, Google Calendar and Stripe, and it sends text reminders on its own.</p></div>
-<div class="fr rv"><h3>Set up client portals</h3><p>I built a whole app from an empty screen: the pages, the accounts, and the data behind them.</p></div>
-<div class="fr rv"><h3>Keep documentation</h3><p>At a group home, I kept the medication records every day. They had to be right.</p></div>
-<div class="fr rv"><h3>Communicate clearly</h3><p>I ran a small camp video team, and I’ve taught people video editing.</p></div>
-<div class="fr rv"><h3>Know the tools</h3><p>Monday.com, Jotform and Zapier are new to me. HTML, CSS and APIs aren’t, so I’ll learn them fast.</p></div>
-</div>
-<h2>A little about me</h2>
-<div class="three">
-<article class="rv"><img src="work/about0.jpg" width="1200" height="800" alt="Yossi looking closely at a broken piece" loading="lazy"><h3>I love problems</h3><p>When something breaks, I want to know why. Finding it and fixing it is the fun part for me.</p></article>
-<article class="rv"><img src="work/about1.jpg" width="1200" height="800" alt="Yossi with three AI helpers" loading="lazy"><h3>I work with AI all day</h3><p>I tested about 300 AI models to learn which one is best at what. One agent checks the others, and calls me when there’s a decision to make.</p></article>
-<article class="rv"><img src="work/about2.jpg" width="1200" height="800" alt="A laptop, a camera and a loaf of bread" loading="lazy"><h3>I make things</h3><p>Software, videos, and bread in a Brooklyn kitchen. If I don’t know how something works yet, I try it until I do.</p></article>
-</div>
-<h2>What I’ve built</h2>
-<div class="two">
-<a class="rv" href="https://workeey.com" target="_blank" rel="noopener"><img src="work/workeey.jpg" width="1200" height="750" alt="The Workeey home page" loading="lazy"><h3>Workeey</h3><p>An app for people who work for themselves: jobs, quotes, invoices and payments. I built it on my own, and it’s live on the web, iPhone and Android.</p><b>Open workeey.com</b></a>
-<a class="rv" href="https://the300agent.com" target="_blank" rel="noopener"><img src="work/agent.jpg" width="1200" height="750" alt="The $300 Agent home page" loading="lazy"><h3>The $300 Agent</h3><p>I gave an AI agent $300 and 90 days to double it, to see what it does on its own. It’s running right now, in public.</p><b>Open the300agent.com</b></a>
-</div></div></section>
+<section id="more"><div class="wrap one-real">
+<div class="rv"><h2>I already do this for my own app</h2>
+<p>Workeey is an app for people who work for themselves. I built it on my own, connected it to QuickBooks, Google Calendar and Stripe, and real people use it.</p>
+<p>When something breaks, I’m the one who finds it.</p>
+<a href="https://workeey.com" target="_blank" rel="noopener">Open workeey.com</a></div>
+<a class="rv pic" href="https://workeey.com" target="_blank" rel="noopener" aria-label="Open workeey.com"><img src="work/workeey.jpg" width="1200" height="750" alt="The Workeey home page" loading="lazy"></a>
+</div></section>
 <div id="after"><div class="in"><h2 class="big">That’s me. <em>Let’s talk.</em></h2><div><h3 class="big">Yossi Grunwald</h3><nav class="reach" aria-label="Contact"><a href="tel:+13473708884"><b>Call</b><span>347 370 8884</span></a><a href="mailto:grunwaldyossi@gmail.com"><b>Email</b><span>grunwaldyossi@gmail.com</span></a><a href="https://www.linkedin.com/in/yossigrunwald" target="_blank" rel="noopener"><b>LinkedIn</b><span>See my profile</span></a><a href="https://yossigrunwald.com" target="_blank" rel="noopener"><b>Resume</b><span>yossigrunwald.com</span></a></nav></div></div></div>
 <script src="lib/three.min.js"></script>
 <script>
@@ -173,23 +163,26 @@ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)
 (()=>{'use strict'
 const $=(i)=>document.getElementById(i),RM=false,CALM=matchMedia('(prefers-reduced-motion:reduce)').matches,narrow=()=>matchMedia('(max-aspect-ratio:1/1),(max-width:820px) and (min-height:481px)').matches
 const cl=(x)=>x<0?0:x>1?1:x,seg=(t,a,b)=>cl((t-a)/(b-a)),io=(x)=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,out=(x)=>1-Math.pow(1-x,3),back=(x)=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}
-/* ---------- how he works, told with one real app ---------- */
-const PART=['Invoices','Reminders','Payments']
-const BUG=[{ask:'Make the invoice total wrong',what:'The total is wrong',why:'The discount was added, not taken off',fix:'Now it’s taken off'},
-{ask:'Send a reminder twice',what:'It went out twice',why:'Two timers were running',fix:'One timer, one reminder'},
-{ask:'Break the pay button',what:'The pay button does nothing',why:'It waits forever for an answer',fix:'It tries again, then says so'}]
-const pick={m:-1},D={},BASE=[0,3.4,8.4,13.8,18.6],LAST=4
-/* one clock for the whole story; the last step replays the breaking and fixing */
-const trip=()=>cur<0||intro>0?13.6:cur===LAST?(pick.m<0?8.5:Math.min(13.6,8.7+qt)):BASE[cur]+t,bugNow=()=>cur===LAST&&pick.m>=0?pick.m:2
+/* ---------- a support ticket, start to finish ---------- */
+const STOP=['Form','Connection','Board'],N=4
+const BUG=[{ask:'“The form won’t submit”',what:'The form won’t submit',why:'A required question is hidden',fix:'It shows again'},
+{ask:'“Nothing came in since Monday”',what:'Orders stopped on Monday',why:'The board’s login expired',fix:'Signed in again'},
+{ask:'“Our new client can’t see the board”',what:'They can’t see the board',why:'Nobody gave them access',fix:'Access added'}]
+const pick={m:-1},D={},BASE=[0,3.6,8.6,12.4,17.4],LAST=4
+const trip=()=>cur<0||intro>0?-1:cur===LAST?99:BASE[cur]+t
+/* what is true right now: which stop is broken, where he stands, what he looks at, how far the orders got */
+function now_(){const P=trip(),E=(a,b)=>io(seg(P,a,b));if(P<0)return{k:1,bad:false,stuck:false,F:9,from:-1,to:1,w:1,look:-1,ok0:false,fixed:-9,alarm:1,doc:1,told:false,in:9}
+ if(P===99){const m=pick.m,q=m<0?-1:qt;return{k:m<0?1:m,bad:q>.15&&q<3,stuck:q>=0&&q<3.2,F:q<0?9:Math.max(0,q-3.2),from:-1,to:m<0?1:m,w:q<0?0:io(seg(q,.6,1.6)),look:q>1.7&&q<2.9?m:-1,ok0:false,fixed:q<0?-9:q-3,alarm:1,doc:q<0||q>4.3?1:0,told:false,in:9}}
+ const two=P>5.9;return{k:1,bad:P>.9&&P<9.3,stuck:P<9.6,F:Math.max(0,P-9.6),from:two?0:-1,to:two?1:0,w:two?E(6,6.9):E(3.8,4.7),look:P>4.8&&P<5.8?0:P>7&&P<8.5?1:-1,ok0:P>5.2&&P<8.6,fixed:P-9.3,alarm:back(seg(P,13.3,13.8)),doc:back(seg(P,15,15.5)),told:P>16.1,in:P}}
 const L3=(b,txt,end,c,a)=>`<div class="r l3 ${c||''}" data-a="${a}"><b>${b}</b><span>${txt}</span><em>${end||''}</em></div>`
 const TK=(txt,a)=>`<div class="r l3 tick" data-a="${a}"><b>✓</b><span>${txt}</span></div>`
 const SHEET=(x)=>`<div class="sheet on"><div class="rows"><div>${x}</div></div></div>`
 const SCENES=[
-{id:'a',name:'Idea',dur:3.4,ok:1e9,h:()=>'It starts with an idea.',html:()=>`<div class="msg" data-a=".5"><small>The idea</small><p>${hl('An app for people who work for themselves. *Invoices*, *reminders* and *payments*, all on the phone.')}</p></div>`},
-{id:'b',name:'Build',dur:5,ok:1e9,h:()=>'I give each piece to the right AI.',html:()=>SHEET(L3('AI 1',PART[0],'','',.9)+L3('AI 2',PART[1],'','',1.25)+L3('AI 3',PART[2],'','',1.6)+TK('I check everything',4))},
-{id:'c',name:'Fix',dur:5.4,ok:4,btn:'Test it again',did:'Tested',pt:'It works.',h:()=>'Something breaks. I fix it.',html:()=>SHEET(L3('Broken',BUG[2].what,'','bad',.6)+L3('Why',BUG[2].why,'','',2.2)+L3('Fixed',BUG[2].fix,'','good',3.2))},
-{id:'d',name:'Live',dur:4.8,ok:1e9,h:()=>'And then it’s live.',html:()=>SHEET(TK('On the web',1.1)+TK('On iPhone',1.8)+TK('On Android',2.5)+TK('Workeey, built on my own',3.3))},
-{id:'z',name:'Try it',dur:1e9,ok:1e9,h:()=>'Now you. Break something.'}]
+{id:'a',name:'Ticket',dur:3.6,ok:1e9,h:()=>'A client writes in.',html:()=>`<div class="msg" data-a=".6"><small>Client, 8:52 AM</small><p>${hl('Hi, our *new orders* stopped showing up on the *board*. Can you check?')}</p></div>`},
+{id:'b',name:'Find',dur:5,ok:1e9,h:()=>'I follow the order.',html:()=>SHEET(L3('Form','Orders come in','works','good',1.6)+L3('Connection','Orders stop here','broken','bad',3)+L3('Why','A field was renamed','','',4))},
+{id:'c',name:'Fix',dur:3.8,ok:.95,btn:'Send the 4 missing orders',did:'All 4 sent',pt:'Nothing was lost.',h:()=>'I fix it.',html:()=>SHEET(L3('Fixed','It uses the new name now','','good',.5))},
+{id:'d',name:'Close',dur:5,ok:1e9,h:()=>'And I finish the job.',html:()=>SHEET(TK('Alert set, so I know first',.9)+TK('Written down for the team',2.6)+TK('Client told it’s fixed',3.7))},
+{id:'z',name:'Try it',dur:1e9,ok:1e9,h:()=>'Your turn. Pick a problem.'}]
 /* ---------- the panel ---------- */
 const INTRO=4.6
 let st=0,party=null,tapd=null
@@ -197,10 +190,10 @@ const U={x:0,y:0,z:1,idle:99,peg:-1,ox:0,oy:0,oz:0}
 let cur=-1,t=0,qt=0,playing=!RM,sent=false,wait=0,react=false,touched=false,intro=RM?0:INTRO,els=null
 const esc=(s)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),hl=(s)=>esc(s).replace(/\*(.+?)\*/g,'<mark>$1</mark>')
 /* ---------- the panel of each step ---------- */
-function ask(){qt=0;fi=0;effects.k=-1;party=null;const B=BUG[pick.m];$('ans').innerHTML=B?L3('Broken',B.what,'','bad',.2)+L3('Why',B.why,'','',1.9)+L3('Fixed',B.fix,'','good',2.9)+TK('Tested again. It works.',4.2):'<div class="r l3 one" data-a=".2"><span>Pick one. I’ll find out why, and fix it.</span></div>';els.p=[...$('ans').children].map((e)=>[e,+e.dataset.a]);document.querySelectorAll('.pickm').forEach((x,i)=>x.setAttribute('aria-pressed',i===pick.m))}
+function ask(){qt=0;fi=0;effects.k=-1;party=null;const B=BUG[pick.m];$('ans').innerHTML=B?L3('Problem',B.what,'','bad',.2)+L3('Why',B.why,'','',1.9)+L3('Fixed',B.fix,'','good',2.9)+TK('Written down for next time',4.3):'<div class="r l3 one" data-a=".2"><span>Pick one, and watch me find it.</span></div>';els.p=[...$('ans').children].map((e)=>[e,+e.dataset.a]);document.querySelectorAll('.pickm').forEach((x,i)=>x.setAttribute('aria-pressed',i===pick.m))}
 const breakIt=(i)=>{fxOn();pick.m=i;ask()}
 function draw(){const S=SCENES[cur],b=$('body');$('h').textContent=S.h();els={p:[],m:[],w:[]}
- if(S.id==='z'){b.innerHTML=`<div class="picks">${BUG.map((m)=>`<button class="pickm">${m.ask}</button>`).join('')}</div><div class="sheet on"><div id="ans" aria-live="polite"></div></div><div class="try on"><button id="mr">Why me?</button><button id="cm">Contact me</button></div>`
+ if(S.id==='z'){b.innerHTML=`<div class="picks">${BUG.map((m)=>`<button class="pickm">${m.ask}</button>`).join('')}</div><div class="sheet on"><div id="ans" aria-live="polite"></div></div><div class="try on"><button id="mr">See my real work</button><button id="cm">Contact me</button></div>`
   document.querySelectorAll('.pickm').forEach((x,i)=>{x.onclick=()=>breakIt(i)});$('mr').onclick=()=>$('more').scrollIntoView({behavior:'smooth'});$('cm').onclick=()=>$('after').scrollIntoView({behavior:'smooth'});pick.m=-1;ask();return}
  b.innerHTML=S.html()+(S.btn?`<div class="act"><button id="ok"><i></i><span>${S.btn}</span></button><small id="nt"></small></div>`:'')
  b.querySelectorAll('[data-a]').forEach((e)=>els.p.push([e,+e.dataset.a]));b.querySelectorAll('mark').forEach((m,i)=>els.m.push([m,1.3+i*.35]));els.act=b.querySelector('.act');if($('ok'))$('ok').onclick=()=>press()}
@@ -209,7 +202,7 @@ function send(quiet){sent=true;st=0;if(!quiet)FX.win();wait=0;const o=$('ok');if
 function press(){fxOn();const o=$('ok');if(!sent)send();else{st=0;FX.win()}party={at:null};o.classList.remove('boom');void o.offsetWidth;o.classList.add('boom')}
 function go(i,p,flow){fi=0;party=null;cur=i;t=0;qt=RM?99:0;sent=false;wait=0;touched=false;intro=0;document.body.classList.remove('intro');document.body.classList.toggle('end',SCENES[i].id==='z');$('intro').classList.add('off');if(p!==undefined)playing=p;if(RM){playing=false;t=SCENES[i].ok<1e8?SCENES[i].ok:3}draw();if(RM)qt=99;icon();if(!flow){at=GUIDE[i][0][0];stopAt=0;if(guided())start();else au.pause()}}
 /* seconds in the voice -> seconds in each scene */
-const GUIDE=[[[0,0],[1.52,0.3],[2.64,1.3],[5.76,3.4]],[[5.76,0.0],[7.08,1.0],[9.6,2.8],[10.12,3.1],[11.76,4.7],[12.24,5.0]],[[12.24,0.0],[13.84,0.7],[15.76,1.4],[17.2,3.0],[17.92,3.4],[18.16,3.9],[18.8,4.9],[19.28,5.4]],[[19.28,0.0],[21.12,1.1],[21.92,1.8],[23.04,2.5],[24.16,3.2],[26.67,4.8]],[[26.67,0],[30.24,4]]],SENTENCE=[1.4,5.64,10.12,12.28,14.2,15.72,19.32,21.16,24.2,26.76,27.8,29.96]
+const GUIDE=[[[0,0],[1.84,0.5],[4.88,3.3],[5.4,3.6]],[[5.4,0.0],[9.04,1.4],[10.08,2.8],[11.68,3.7],[14.64,4.7],[15.04,5.0]],[[15.04,0.0],[15.96,0.9],[17.76,3.4],[18.16,3.8]],[[18.16,0.0],[19.76,0.9],[23.12,2.3],[23.6,2.6],[25.08,3.6],[26.16,4.5],[26.59,5.0]],[[26.59,0],[29.68,4]]],SENTENCE=[1.56,5.48,6.52,8.96,10.08,11.4,14.96,18.08,19.68,23.64,25.16,26.68,29.4]
 
 /* ---------- one voice from start to end; the picture follows it ---------- */
 let snd=true,busy=false,at=0,stopAt=0,pend=0,early=9,hold=false,scrubbed=false;const au=new Audio();au.preload='auto'
@@ -256,11 +249,11 @@ const SCALE=[0,2,4,7,9,12,14,16,19,21,24],note=(i)=>392*Math.pow(2,SCALE[i%SCALE
 const FX={pop:(i)=>tone(320+(i*67)%240,560+(i*67)%240,.09,.05),fall:()=>tone(260,85,.28,.16,'triangle'),link:(i)=>{tone(note(i),note(i),.38,.1);tone(note(i)*2,note(i)*2,.2,.03)},tick:()=>tone(1250,1500,.05,.045),low:()=>tone(196,147,.7,.13,'triangle'),win:()=>[0,2,4,5].forEach((k,i)=>setTimeout(()=>FX.link(k),i*85))}
 /* what is heard and when, taken from the same times as the picture */
 function score(){const E=[],add=(a,k,i)=>E.push([a,k,i]),id=SCENES[cur].id
- if(id==='a'){add(.5,'pop',1);add(.9,'link',2)}
- if(id==='b'){[1.3,1.65,2].forEach((a,i)=>add(a,'pop',i));[3.95,4.3,4.65].forEach((a,i)=>add(a,'link',i))}
- if(id==='c'){add(.5,'fall');add(.65,'low');add(2.2,'tick');add(3.2,'link',4)}
- if(id==='d')[.5,1.1,1.8,2.5].forEach((a,i)=>add(a,'link',i+3))
- if(id==='z'&&pick.m>=0){add(.15,'fall');add(.3,'low');add(1.9,'tick');add(2.9,'link',4);add(4.2,'win')}
+ if(id==='a'){[.3,.7,1.1,1.5].forEach((a,i)=>add(a,'pop',i));add(.95,'low')}
+ if(id==='b'){add(1.6,'link',2);add(3,'fall');add(4,'tick')}
+ if(id==='c'){add(.7,'link',4);[1.9,2.2,2.5,2.8].forEach((a,i)=>add(a,'link',i+2))}
+ if(id==='d'){add(.9,'link',5);add(2.6,'pop',2);add(3.7,'win')}
+ if(id==='z'&&pick.m>=0){add(.15,'fall');add(1.9,'tick');add(3,'link',4);[4.1,4.4,4.7,5].forEach((a,i)=>add(a,'link',i+2))}
  return E}
 function effects(){if(!snd||cur<0||!els)return;const T=cur===LAST?qt:t;if(fi===0||effects.k!==cur){effects.E=score();effects.k=cur}const E=effects.E;while(fi<E.length&&E[fi][0]<=T){const [a,k,i]=E[fi];if(T-a<.35)FX[k](i||0);fi++}}
 const PL='<svg viewBox="0 0 20 20"><path d="M5 2.5v15l12.5-7.5z"/></svg>',PA='<svg viewBox="0 0 20 20"><path d="M4 2.5h4.2v15H4zM11.8 2.5H16v15h-4.2z"/></svg>'
@@ -268,8 +261,8 @@ const icon=()=>{const p=playing&&!(SCENES[cur]&&SCENES[cur].id==='z');$('pp').in
 $('pp').onclick=()=>{if(SCENES[cur]&&SCENES[cur].id==='z'){go(0,true);return}playing=!playing;react=false;touched=false;resume();icon()}
 SCENES.slice(0,LAST+1).forEach((S,i)=>{const b=document.createElement('button');b.className='sc';b.innerHTML=`<u><i></i></u>${S.name}`;b.onclick=()=>{if(scrubbed){scrubbed=false;return}go(i,!RM)};$('bar').append(b);S.b=b;S.f=b.querySelector('i')})
 const on=(e,v)=>{if(e&&e._o!==v){e._o=v;e.classList.toggle('on',v)}}
-function panel(){const S=SCENES[cur],z=S.id==='z';if(z&&pick.m<0&&qt>9){pick.m=2;ask()}const T=z?qt:t;for(const [e,a] of els.p)on(e,T>=a);for(const [e,a] of els.m)on(e,T>=a)
- if(els.act){on(els.act,sent||t>=3.1);$('ok').querySelector('i').style.transform=`scaleX(${sent?0:cl(wait/2.4)})`}
+function panel(){const S=SCENES[cur],z=S.id==='z';if(z&&pick.m<0&&qt>9){pick.m=1;ask()}const T=z?qt:t;for(const [e,a] of els.p)on(e,T>=a);for(const [e,a] of els.m)on(e,T>=a)
+ if(els.act){on(els.act,sent||t>=.1);$('ok').querySelector('i').style.transform=`scaleX(${sent?0:cl(wait/2.4)})`}
  SCENES.forEach((s,i)=>{s.b.classList.toggle('cur',i===cur);s.f.style.transform=`scaleX(${i<cur||z?1:i>cur?0:share()})`})}
 /* ---------- the world ---------- */
 let W3=null
@@ -283,36 +276,38 @@ function world(){const T=THREE,R=new T.WebGLRenderer({antialias:true,alpha:true,
  sc.add(new T.HemisphereLight(C('#F2F6FF'),C('#59605E'),.62))
  const sun=new T.DirectionalLight(C('#FFF3DE'),.78);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0006;sun.shadow.normalBias=.05;sun.shadow.radius=3;sc.add(sun,sun.target)
  const std=(c)=>new T.MeshStandardMaterial({color:C(c),roughness:.78,metalness:0}),V3=(x,y,z)=>new T.Vector3(x,y,z)
- const ease=(x)=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2
  const box=(w,h,d,r,c,x,y,z,p)=>{const m=new T.Mesh(RB(w,h,d,r),std(c));m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;(p||sc).add(m);return m}
- /* the same block, standing up: width, height, thickness */
  const up=(w,h,d,r,c,x,y,z,p)=>{const m=box(w,d,h,r,c,x,y,z,p);m.rotation.x=Math.PI/2;return m}
- box(37,.6,13.5,1.8,'#333B39',4.6,0,-.6)
- /* Yossi */
- const FG=[],bodyG=new T.LatheGeometry([[0,0],[.62,0],[.66,.1],[.6,.75],[.42,1.35],[.3,1.55],[0,1.6]].map((p)=>new T.Vector2(...p)),28),me=new T.Group();{const b=new T.Mesh(bodyG,std('#FF9A6B')),h=new T.Mesh(new T.SphereGeometry(.5,28,20),std('#F6D9B4'));h.position.y=1.92;b.castShadow=h.castShadow=true;me.add(b,h);sc.add(me);FG.push({g:me,k:2.1,bump:-9})}
- /* three AI helpers: square heads, so nobody takes them for people */
- const BOT=[[-3.6,'#3B82F6'],[.6,'#7FB0FF'],[4.8,'#E8EDF2']].map(([x,c],i)=>{const g=new T.Group();box(1.5,1.35,1.15,.32,c,0,0,0,g);box(1.42,1.05,1.05,.3,c,0,1.5,0,g);up(1.06,.52,.1,.2,'#141817',0,2.03,.5,g);[-.24,.24].forEach((e)=>{const m=new T.Mesh(new T.SphereGeometry(.1,12,10),new T.MeshBasicMaterial({color:C('#9BE7C6')}));m.position.set(e,2.03,.63);g.add(m)});const a=new T.Mesh(new T.CylinderGeometry(.04,.04,.4,8),std(c)),l=new T.Mesh(new T.SphereGeometry(.13,14,10),new T.MeshBasicMaterial({color:C('#59605E')}));a.position.y=2.72;l.position.y=2.98;g.add(a,l);g.position.set(x,.6,-3.6);g.scale.setScalar(1.5);sc.add(g);const f={g,l,k:1.5,bump:-9,x};FG.push(f);return f})
- /* the phone they fill */
- const RY=-.2,phone=(x,z)=>{const g=new T.Group();g.position.set(x,.6,z);g.rotation.y=RY;up(5.7,10.6,.7,.85,'#0F1312',0,5.3,0,g);up(5.1,9.9,.2,.6,'#2F6FE0',0,5.3,.62,g);sc.add(g);g.updateMatrixWorld(true);return g}
- const ph=phone(11.6,-1.2),ph2=phone(19,-1.2);up(1.5,.3,.12,.14,'#0F1312',0,9.75,.8,ph)
- /* its three pieces */
- const COL=['#FFFFFF','#A9CBFF','#35C48D'],SL=[[7.25,3.5],[4.1,2.2],[1.75,1.5]],BLOCK=SL.map(([y,h],i)=>{const g=new T.Group(),m=up(4.4,h,.45,.38,COL[i],0,0,0,g),d=[];if(i===0){up(1.5,.3,.12,.14,'#3B82F6',-1.1,1.1,.44,g);[.5,.85,.65,1.15,1.5].forEach((q,k)=>d.push(up(.5,q,.14,.12,k===4?'#35C48D':'#7FB0FF',-1.5+k*.75,-1.3+q/2,.44,g)))}if(i===1)[.45,-.4].forEach((q,k)=>{up(.55,.55,.14,.26,k?'#FF9A6B':'#3472D8',-1.55,q,.44,g);up(2.3-k*.6,.24,.1,.11,'#FFFFFF',.2-k*.3,q,.44,g)});if(i===2)up(1.9,.34,.12,.16,'#FFFFFF',0,0,.44,g);sc.add(g);return{g,m,i,to:ph.localToWorld(V3(0,y,.86)),p:null,c:new T.Color().copy(K(COL[i]))}})
- /* the real Workeey, on three screens */
- const pic=(f,w,h)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:C('#FFFFFF'),transparent:true,opacity:0}));m.material.visible=false;new T.TextureLoader().load('work/'+f,(x)=>{x.encoding=T.sRGBEncoding;x.anisotropy=R.capabilities.getMaxAnisotropy();x.generateMipmaps=true;m.material.map=x;m.material.needsUpdate=true});return m}
- const s1=pic('app.jpg',5.15,9.9),s2=pic('app.jpg',5.15,9.9);s1.position.set(0,5.3,.86);s2.position.set(0,5.3,.86);ph.add(s1);ph2.add(s2)
- const web=new T.Group();up(13.2,8.9,.6,.5,'#0F1312',0,4.45,0,web);const s3=pic('workeey.jpg',12.5,7.8);s3.position.set(0,4.45,.66);web.add(s3);web.rotation.y=RY*.5;sc.add(web)
- /* where he looks, and the test that runs over the phone */
- const ray=new T.Mesh(new T.CylinderGeometry(.09,.42,1,20,1,true),new T.MeshBasicMaterial({color:C('#FFD9A0'),transparent:true,opacity:0,side:T.DoubleSide,depthWrite:false}));sc.add(ray)
- const scan=new T.Mesh(new T.PlaneGeometry(5.1,.5),new T.MeshBasicMaterial({color:C('#9BE7C6'),transparent:true,opacity:0,depthWrite:false}));scan.position.z=1.6;ph.add(scan)
+ const grp=(x,y,z,ry)=>{const g=new T.Group();g.position.set(x,y,z);g.rotation.y=ry||0;sc.add(g);return g}
+ box(36,.6,13.5,1.8,'#333B39',4.4,0,-.4)
+ /* two people: Yossi and the client */
+ const FG=[],bodyG=new T.LatheGeometry([[0,0],[.62,0],[.66,.1],[.6,.75],[.42,1.35],[.3,1.55],[0,1.6]].map((p)=>new T.Vector2(...p)),28),man=(c,x,z,k)=>{const g=grp(x,.6,z),b=new T.Mesh(bodyG,std(c)),h=new T.Mesh(new T.SphereGeometry(.5,28,20),std('#F6D9B4'));h.position.y=1.92;b.castShadow=h.castShadow=true;g.add(b,h);g.scale.setScalar(k);const f={g,bump:-9};FG.push(f);return f}
+ const me=man('#FF9A6B',1,3.4,2.1),cli=man('#E8EDF2',-10.2,-.6,1.8)
+ /* the road an order takes */
+ const X0=-1.4,X1=11.2,TZ=.7,XS=[-3.6,5,14.8],TL=[...Array(14)].map((_,i)=>{const u=(i+.5)/14,m=box(.72,.3,1.7,.2,'#4A5250',X0+(X1-X0)*u,.55,TZ);return{m,u,c:new T.Color().copy(K('#4A5250'))}})
+ /* stop 1: the form */
+ const fo=grp(XS[0],.6,-1.7,-.12);up(4.8,6.6,.6,.5,'#E8EDF2',0,3.3,0,fo);const fTop=up(4.8,1,.7,.35,'#3472D8',0,6.17,.03,fo);[4.6,3.45,2.3].forEach((y,i)=>{up(3.9,.72,.2,.25,'#C5CED6',0,y,.58,fo);up([2.6,1.8,3][i],.24,.12,.11,'#7C8A93',[-.4,-.8,-.2][i],y,.76,fo)});const fBtn=up(2.2,.78,.35,.32,'#35C48D',.8,1.1,.58,fo)
+ /* stop 2: the connection, with a link on top that comes apart */
+ const gate=[box(1.3,4.3,.9,.35,'#3472D8',XS[1],.6,TZ-2.1),box(1.3,4.3,.9,.35,'#3472D8',XS[1],.6,TZ+2.1),box(1.8,1.1,5.6,.5,'#3472D8',XS[1],4.6,TZ)],gc=new T.Color().copy(K('#3472D8'))
+ const ring=(x)=>{const g=grp(XS[1]+x,7,TZ+.4),m=new T.Mesh(new T.TorusGeometry(.72,.2,14,40),std('#FFFFFF'));m.scale.x=1.45;m.castShadow=true;g.add(m);return g},r1=ring(-.75),r2=ring(.75);r2.rotation.x=.9
+ /* stop 3: the board */
+ const bo=grp(XS[2],.6,-2.8,-.16);up(10,7.8,.6,.5,'#E8EDF2',0,3.9,0,bo);const bTop=up(10,1.05,.7,.35,'#3472D8',0,7.36,.03,bo);[-3.1,0,3.1].forEach((x)=>up(2.7,5.7,.12,.3,'#CFD8DF',x,3.35,.58,bo));bo.updateMatrixWorld(true)
+ const SLOT=[...Array(6)].map((_,i)=>bo.localToWorld(V3([-3.1,0,3.1][i%3],i<3?4.75:2.35,.86)))
+ /* the orders */
+ const ORD=[...Array(N+2)].map((_,i)=>{const g=new T.Group(),m=box(2.1,.55,1.5,.32,'#FF9A6B',0,0,0,g);box(1.3,.14,.26,.12,'#FFFFFF',0,.55,-.25,g);box(.8,.14,.26,.12,'#FFFFFF',-.25,.55,.25,g);sc.add(g);return{g,m,p:null,c:new T.Color().copy(K('#FF9A6B'))}})
+ /* the alert and the note he leaves behind */
+ const bell=grp(XS[1],5.9,TZ+2.2),bm=new T.Mesh(new T.LatheGeometry([[0,1.15],[.3,1.1],[.5,.8],[.55,.35],[.8,.05],[0,.05]].map((p)=>new T.Vector2(...p)),24),std('#FFD666')),bb=new T.Mesh(new T.SphereGeometry(.18,14,10),std('#FFD666'));bm.castShadow=true;bb.position.y=-.02;bell.add(bm,bb)
+ const doc=grp(11.2,.6,4.3,-.2);up(2.1,2.7,.2,.25,'#FFFFFF',0,1.35,0,doc);[2.1,1.6,1.1,.6].forEach((y,i)=>up(i?1.4-i*.12:1,.2,.08,.09,i?'#9FB0BC':'#3472D8',i?-.05:-.25,y,.2,doc))
+ const ray=new T.Mesh(new T.CylinderGeometry(.09,.5,1,20,1,true),new T.MeshBasicMaterial({color:C('#FFD9A0'),transparent:true,opacity:0,side:T.DoubleSide,depthWrite:false}));sc.add(ray)
 
  /* labels */
  const labs=[...Array(24)].map(()=>{const d=document.createElement('div');d.className='lab';$('labs').append(d);return d});let ln=0;const V=new T.Vector3()
  const put=[];function lab(v,html,cls,show,dy=0,dx=0){const d=labs[ln++];if(!d)return;if(!show){if(d._on){d._on=0;d._k=null;d.classList.remove('on')}return}if(d._h!==html){d._h=html;d.innerHTML=html}const c='lab '+(cls||'')+' on';if(d._c!==c||!d._on){d._c=c;d._on=1;d.className=c}V.copy(v).project(cam);d._x=1;const w=d.offsetWidth/2+6;let x=(V.x+1)/2*vw+dx,y=(1-V.y)/2*vh+dy;x=Math.max(w,Math.min(vw-w,x));const hh=d.offsetHeight/2+4,nw=narrow();const edge=vh<481?52:104;if(!nw&&y+hh>vh-edge)y=vh-edge-hh;const low=nw&&y+hh>vh,far=/far/.test(cls||'');if(low&&!far&&(y<vh+40||/huge/.test(cls||'')))y=vh-hh;if(nw&&!far&&y-hh<44&&y>4)y=44+hh;let hid=nw?y+hh>vh+1||y<48:x<vw*.36;if(!hid){const W=w-4,H=hh-2,hit=(X,Y)=>put.some((p)=>Math.abs(p[0]-X)<p[2]+W&&Math.abs(p[1]-Y)<p[3]+H),fits=(X,Y)=>X-w>=0&&X+w<=vw&&Y-hh>=(nw?42:0)&&Y+hh<=vh,T=[d._k||[0,0],[0,0],[1,0],[-1,0],[0,-1],[0,1],[1,-1],[-1,-1],[1,1],[-1,1],[1.7,0],[-1.7,0],[0,1.8],[0,-1.8],[1.7,1],[-1.7,1]].find(([a,b])=>{const X=x+a*(W*.95+14),Y=y+b*(H*1.9+3);return!hit(X,Y)&&((a===0&&b===0)||fits(X,Y))});if(T){d._k=T;x+=T[0]*(W*.95+14);y+=T[1]*(H*1.9+3);put.push([x,y,W,H])}else{hid=true;d._k=null}}d.style.visibility=hid?'hidden':'';d.style.transform=`translate(${x}px,${y}px) translate(-50%,-50%)`}
  let vw=1,vh=1;function size(){const r=$('map').getBoundingClientRect();vw=r.width;vh=r.height;R.setSize(vw,vh,false);cam.aspect=vw/vh;if(narrow())cam.clearViewOffset();else cam.setViewOffset(vw,vh,-vw*.17,0,vw,vh);cam.updateProjectionMatrix()}
  addEventListener('resize',size);size();if(window.ResizeObserver)new ResizeObserver(size).observe($('map'))
- const CAM={i:[3.4,-1,66,-.2,.4],a:[-1.5,-1,46,-.2,.36],b:[2.6,-1,50,-.18,.4],c:[8,-1,42,-.24,.32],d:[7.2,-1,60,-.12,.34],z:[7.4,-1,46,-.22,.34]}
- const shot=(id)=>{const c=CAM[id].slice();if(narrow()){c[2]*=.86*Math.max(1,1.75/cam.aspect);if(id==='d')c[2]*=1.2;if(id==='a')c[0]=1.5}else c[2]*=Math.max(1,1.6/cam.aspect);return c}
- const CY=()=>narrow()?5.6:4.2
+ const CAM={i:[4.6,-1,66,-.16,.42],a:[-.5,-1,54,-.18,.4],b:[1.6,-1,48,-.18,.38],c:[8.6,-1,50,-.18,.4],d:[4.6,-1,58,-.14,.4],z:[5.4,-1,60,-.16,.42]}
+ const shot=(id)=>{const c=CAM[id].slice();if(narrow()){c[2]*=.86*Math.max(1,1.75/cam.aspect);if(id==='a'||id==='d')c[0]+=1.5}else c[2]*=Math.max(1,1.6/cam.aspect);return c}
+ const CY=()=>narrow()?4.4:3.4
 
  const cs={v:null};let mx=0,my=0;addEventListener('pointermove',(e)=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}})
  function view(id,dt,k){const w=shot(id);if(!cs.v||RM)cs.v=w.slice();else{const f=1-Math.exp(-dt*k);for(let i=0;i<5;i++)cs.v[i]+=(w[i]-cs.v[i])*f}
@@ -320,41 +315,39 @@ function world(){const T=THREE,R=new T.WebGLRenderer({antialias:true,alpha:true,
   const s=Math.min(70,d*.62);if(Math.abs(s-(sun._s||0))>.5){sun._s=s;const c=sun.shadow.camera;c.left=c.bottom=-s;c.right=c.top=s;c.near=1;c.far=260;c.updateProjectionMatrix()}
   const q=cl((cur<0?0:cur+cl(t/SCENES[Math.max(cur,0)].dur))/4);sun.target.position.set(x,0,-y);const sx=30+q*10,sy=58,sz=54;sun.position.set(x+sx,sy,-y+sz);sun.intensity=.44*Math.hypot(sx,sy,sz)/sy}
  let now=0
- const HOME=V3(-8.6,.6,2.6),DESK=V3(6.7,.6,2.7),NEAR=V3(1.6,.6,3.2),MESS=[[-1.15,.55,.25],[1.15,.35,-.35],[0,-.75,.15]],tmp=V3(0,0,0),UPV=V3(0,1,0)
- const frame=function(dt){now+=dt;ln=0;put.length=0;const id=intro>0?'i':SCENES[cur].id,kk=RM?1:1-Math.exp(-dt*11),P=trip(),b=bugNow(),m_=narrow(),bad=P>8.8&&P<11.6,live=id==='d'
-  /* Yossi: thinks, walks over, looks, fixes */
-  const w=ease(seg(P,9.5,10.7)),from=id==='z'?NEAR:HOME;tmp.copy(from).lerp(DESK,w);const step_=w>0&&w<1?Math.abs(Math.sin(w*Math.PI*5))*.9:0,hop=(a)=>{const q=P-a;return q>0&&q<.5?Math.sin(q/.5*Math.PI)*1.4:0}
-  if(!me._p){me._p=tmp.clone()}me._p.lerp(tmp,kk);const bp=(f)=>{const q=now-f.bump;return q<.5?Math.sin(q/.5*Math.PI)*1.5:0},all=party?(party.at==null?(party.at=now,0):now-party.at<.6?Math.sin((now-party.at)/.6*Math.PI)*1.6:0):0
-  me.position.set(me._p.x,me._p.y+step_+bp(FG[0])+all+hop(.4)+hop(3.6)+hop(11.2)+(live?hop(14.3):0),me._p.z);me.rotation.z=w>0&&w<1?Math.sin(w*Math.PI*5)*.09:0;me.scale.setScalar(FG[0].k)
-  BOT.forEach((f,i)=>{const work=P>4.7+i*.35&&P<6.6+i*.35;f.g.position.y=.6+bp(f)+all+(work?Math.abs(Math.sin(now*9+i))*.22:0)+(live?hop(14.4+i*.12):0);f.g.rotation.z=work?Math.sin(now*9+i)*.035:0;f.l.material.color.lerp(K(work?'#FFD666':P>6.6?'#35C48D':'#59605E'),kk)})
-  /* the pieces: a rough idea, then in work, then in the phone */
-  BLOCK.forEach((q,i)=>{const t1=ease(seg(P,3.7+i*.35,4.7+i*.35)),t2=ease(seg(P,6.5+i*.35,7.4+i*.35)),d=MESS[i],hit=bad&&i===b,B=BOT[i];tmp.set(HOME.x+d[0]*1.5,8.1+d[1]*1.7+Math.sin(now*1.6+i)*.12,HOME.z+d[2]);tmp.lerp(V3(B.x,7.1+Math.sin(now*2+i)*.12,-3.4),t1);tmp.y+=Math.sin(t1*Math.PI)*1.6;tmp.lerp(q.to,t2);tmp.y+=Math.sin(t2*Math.PI)*1.8
-   const drop=hit?1:0;if(drop){tmp.y-=.55;tmp.z+=1.1;tmp.x-=.35+Math.sin(now*38)*.07}if(!q.p)q.p=tmp.clone();q.p.lerp(tmp,RM?1:1-Math.exp(-dt*13));q.g.position.copy(q.p)
-   const mess=1-t1,s=live&&P>14?.001:(.5+.5*t2)*(P<3.4?Math.max(.001,back(seg(P,.45+i*.12,1+i*.12))):1);q.s=q.s==null?s:q.s+(s-q.s)*kk;q.g.scale.setScalar(Math.max(.001,q.s));const rz=mess*Math.sin(i*2.4+1)*.5+(hit?.24+Math.sin(now*30)*.02:0),ry=mess*Math.cos(i*2)*.6+t1*(1-t2)*Math.sin(now*2.2+i)*.45+RY*t2;q.g.rotation.z+=(rz-q.g.rotation.z)*kk;q.g.rotation.y+=(ry-q.g.rotation.y)*kk
-   const raw=P<5.5+i*.35,ok=i===b&&P>=11.6&&P<13.8;q.c.lerp(K(hit?'#FF5A4F':raw?'#FF9A6B':COL[i]),kk);q.m.material.color.copy(q.c);q.g.children.forEach((e,k)=>{if(k)e.scale.setScalar(raw?.001:1)});q.g.visible=q.s>.02})
-  /* looking for the reason */
-  const look=P>10.7&&P<11.6,q=BLOCK[b];ray.material.opacity+=((look?.5:0)-ray.material.opacity)*kk;{const a=V3(me.position.x+.6,me.position.y+4.1,me.position.z),e=q.g.position,l=a.distanceTo(e);ray.position.copy(a).add(e).multiplyScalar(.5);ray.scale.set(1.5,l,1.5);ray.quaternion.setFromUnitVectors(UPV,tmp.copy(a).sub(e).normalize())}
-  const sw=seg(P,12.3,13.3);scan.material.opacity=sw>0&&sw<1?.8:0;scan.position.y=.7+sw*9.2
-  /* live */
-  const fade=(m,a)=>{const v=live&&P>a&&m.material.map?1:0,o=m.material.opacity+(v-m.material.opacity)*Math.min(1,kk*1.2);m.material.opacity=o;m.material.visible=o>.01};fade(s1,14.2);fade(s2,16.3);s3.material.opacity=1;s3.material.visible=!!s3.material.map
-  const rise=(a)=>live?back(seg(P,a,a+.6)):0,r1=rise(14.9),r2=rise(16.2);web.position.set(-.4,-9.6+r1*13.9,-8.4);web.visible=r1>.01;ph2.position.y=.6-11.4*(1-r2);ph2.visible=r2>.01
+ const HOME=V3(-7.4,.6,4.3),AT=[V3(-6.6,.6,2.6),V3(7.9,.6,2.9),V3(9.4,.6,3)],LOOK=[V3(-3.2,4.2,-.9),V3(5,5,1.6),V3(13.6,4.6,-1.8)],tmp=V3(0,0,0),a_=V3(0,0,0),UPV=V3(0,1,0),QX=[.05,.44,.93]
+ const frame=function(dt){now+=dt;ln=0;put.length=0;const id=intro>0?'i':SCENES[cur].id,kk=RM?1:1-Math.exp(-dt*11),S=now_(),k=S.k
+  const bp=(f)=>{const q=now-f.bump;return q<.5?Math.sin(q/.5*Math.PI)*1.5:0},all=party?(party.at==null?(party.at=now,0):now-party.at<.6?Math.sin((now-party.at)/.6*Math.PI)*1.6:0):0,hop=(q)=>q>0&&q<.5?Math.sin(q/.5*Math.PI)*1.4:0
+  /* Yossi walks from stop to stop */
+  const w=S.w,mv=w>0&&w<1;tmp.copy(S.from<0?HOME:AT[S.from]).lerp(AT[S.to],w);if(!me.p)me.p=tmp.clone();me.p.lerp(tmp,kk);me.g.position.set(me.p.x,me.p.y+(mv?Math.abs(Math.sin(w*Math.PI*4))*.9:0)+bp(me)+all+hop(S.fixed+.4),me.p.z);me.g.rotation.z=mv?Math.sin(w*Math.PI*4)*.09:0
+  const upset=id==='a'&&S.in>.4&&S.in<3;cli.g.position.y=.6+bp(cli)+(upset?Math.abs(Math.sin(S.in*6))*.5:0)+(S.told?hop(S.in-16.2)+hop(S.in-16.8):0)
+  /* the stops: blue, red when broken, green when checked or fixed */
+  const col=(i)=>S.bad&&i===k?'#E5453A':(i===0&&S.ok0)||(i===k&&S.fixed>0&&S.fixed<8)?'#2BA876':'#3472D8';gc.lerp(K(col(1)),kk);gate.forEach((m)=>m.material.color.copy(gc));fTop.material.color.lerp(K(col(0)),kk);bTop.material.color.lerp(K(col(2)),kk);fBtn.material.color.lerp(K(S.bad&&k===0?'#7C8A93':'#35C48D'),kk)
+  const apart=S.bad&&k===1?1:0;r1._a=(r1._a||0)+(apart-(r1._a||0))*kk;r1.position.x=XS[1]-.75-r1._a*.95;r2.position.x=XS[1]+.75+r1._a*.95;r1.rotation.z=r1._a*.3+(apart?Math.sin(now*22)*.03:0);r2.rotation.z=-r1._a*.35
+  /* the orders: two are on the board, four are waiting or on their way */
+  const reach=S.stuck?QX[k]:1;TL.forEach((q)=>{q.c.lerp(K(q.u<=reach?(S.stuck&&S.bad?'#8A5A46':S.fixed>0?'#2BA876':'#3472D8'):'#4A5250'),kk);q.m.material.color.copy(q.c)})
+  ORD.forEach((o,i)=>{const n=i-2;let flat=1,vis=1;if(n<0){tmp.copy(SLOT[i]);flat=0}else{const inn=S.in>8?1:io(seg(S.in,.15+n*.4,.95+n*.4)),q=QX[k]-n*.115,low=q<.06,qx=X0+(X1-X0)*(low?Math.max(.03,QX[k]-Math.floor(QX[k]/.115)*.115):q),qy=.88+(low?(n-Math.floor(QX[k]/.115))*.66:0);vis=inn>0?1:0;a_.set(X0+(X1-X0)*(q<.03?.03:q)*inn,qy,TZ);a_.x=X0-1.2+(qx-X0+1.2)*inn;const f=S.stuck?0:seg(S.F,n*.28,n*.28+1.15),go=io(seg(f,0,.62)),lift=io(seg(f,.55,1));tmp.set(a_.x+(X1-a_.x)*go,a_.y+(.88-a_.y)*go,TZ);tmp.lerp(SLOT[i],lift);tmp.y+=Math.sin(lift*Math.PI)*1.3;flat=1-lift}
+   if(!o.p)o.p=tmp.clone();o.p.lerp(tmp,RM?1:1-Math.exp(-dt*12));o.g.position.copy(o.p);o.g.rotation.x+=((1-flat)*Math.PI/2-o.g.rotation.x)*kk;o.g.rotation.y+=(0-o.g.rotation.y)*kk;o.g.visible=!!vis;o.c.lerp(K(flat<.5?(n<0?'#7FB0FF':'#35C48D'):'#FF9A6B'),kk);o.m.material.color.copy(o.c)})
+  bell.scale.setScalar(Math.max(.001,S.alarm*1.15));bell.rotation.z=id==='d'&&S.in>13.3&&S.in<14.8?Math.sin(now*20)*.22:0;doc._s=(doc._s||0)+(S.doc-(doc._s||0))*kk;doc.scale.setScalar(Math.max(.001,doc._s))
+  /* where he looks */
+  ray.material.opacity+=((S.look>=0?.5:0)-ray.material.opacity)*kk;{const e=LOOK[S.look>=0?S.look:S.to];a_.set(me.g.position.x+(S.to===1?-.6:.7),me.g.position.y+4.1,me.g.position.z-.1);const l=a_.distanceTo(e);ray.position.copy(a_).add(e).multiplyScalar(.5);ray.scale.set(1.7,l,1.7);ray.quaternion.setFromUnitVectors(UPV,tmp.copy(a_).sub(e).normalize())}
   view(id,dt,id==='i'?1.2:2.2)
   /* names */
-  if(id!=='i'){const mp=me.position,top=V3(mp.x,mp.y+5.9,mp.z);lab(V3(HOME.x,11.9,HOME.z),'An idea','key',P>.9&&P<3.7);lab(id==='a'?V3(mp.x+2.6,mp.y+2.4,mp.z):top,`Yossi${look?'<i>finds out why</i>':''}`,'',(id==='a'&&P>.4)||(P>8.5&&P<11.6)||(id==='z'&&P<11.6),-4)
-   BOT.forEach((f,i)=>lab(V3(f.x,.9,-1.6),`AI ${i+1}<i>${PART[i].toLowerCase()}</i>`,'far',id==='b'&&P>4.3+i*.35,8))
-   lab(V3(q.to.x+1.4,q.to.y+(b===0?2.4:1.7),q.to.z+1),bad?'Broken':'Fixed',bad?'key red':'key green',P>8.9&&P<13.7&&!(P>11.6&&P<11.7)&&id!=='d',-6,30)
-   lab(V3(-.4,13.7,-8.4),'Web','key',live&&P>15.3);lab(V3(11.6,12.3,-1.2),'iPhone','key',live&&P>15.6);lab(V3(19,12.3,-1.2),'Android','key',live&&P>16.7)}
+  if(id!=='i'){const top=[8,8.7,9.2],XL=[XS[0],XS[1],XS[2]],ZL=[-1.7,TZ,-2.8];[0,1,2].forEach((i)=>{const bad=S.bad&&i===k&&(id==='z'||S.in>7),good=(i===0&&S.ok0)||(i===k&&S.fixed>0&&S.fixed<8);lab(V3(XL[i],top[i],ZL[i]),`${STOP[i]}${bad?'<i>broken</i>':good?`<i>${i===0&&S.ok0?'works':'fixed'}</i>`:''}`,bad?'key red':good?'key green':'far',(id!=='d'||i!==1)&&!(narrow()&&(id==='d'||(!bad&&!good))),-4)})
+   lab(V3(me.g.position.x,me.g.position.y+5.8,me.g.position.z),`Yossi`,'',id!=='d'&&!mv&&!(narrow()&&id!=='a'),-2);lab(V3(cli.g.position.x,6.1,cli.g.position.z),`Client${S.told?'<i>it’s fixed</i>':''}`,S.told?'key green':'',id==='a'||id==='d',-2)
+   lab(V3(XS[1],9.2,TZ+2),'Alert','key',id==='d'&&S.in>13.6,-2);lab(V3(11.2,4,4.3),'Notes','key',id==='d'&&S.in>15.3,-2);lab(V3(X0+(X1-X0)*.2,3,TZ),'4 orders stuck','key red',(id==='a'||id==='b')&&S.in>2.2&&S.in<5.6,-2)}
   for(;ln<24;){const l=labs[ln++];if(l._on){l._on=0;l.classList.remove('on')}}
   if(!window.__skip)R.render(sc,cam)}
  frame.less=(l)=>{if(l===1)R.setPixelRatio(Math.min(1,devicePixelRatio||1));if(l===2){sun.shadow.map&&sun.shadow.map.dispose();sun.shadow.map=null;sun.shadow.mapSize.set(1024,1024);R.setPixelRatio(.75)}if(l===3)R.setPixelRatio(.55);size()}
  frame.r=R;frame.now=()=>now;frame.bump=(i)=>{FG[i].bump=now}
  frame.scale=()=>2*cs.v[2]*U.z*Math.tan(Math.PI/12)/vh;frame.tilt=()=>cs.v[4]
- frame.hit=(cx,cy)=>{const r=$('map').getBoundingClientRect(),x=cx-r.left,y=cy-r.top,v=V3(0,0,0),far=(p,h)=>{v.copy(p);v.y+=h;v.project(cam);return Math.hypot((v.x+1)/2*vw-x,(1-v.y)/2*vh-y)};let best=null,bd=50;FG.forEach((f,i)=>{const d=far(f.g.position,2.6);if(d<bd){bd=d;best={fig:i}}});if(cur===LAST)BLOCK.forEach((q,i)=>{const d=far(q.g.position,0);if(d<bd){bd=d;best={part:i}}});return best}
+ frame.hit=(cx,cy)=>{const r=$('map').getBoundingClientRect(),x=cx-r.left,y=cy-r.top,v=V3(0,0,0);let best=null,bd=50;const far=(p,h,b)=>{v.copy(p);v.y+=h;v.project(cam);const d=Math.hypot((v.x+1)/2*vw-x,(1-v.y)/2*vh-y);if(d<bd){bd=d;best=b}};FG.forEach((f,i)=>far(f.g.position,2.6,{fig:i}));if(cur===LAST)[fo.position,gate[2].position,bo.position].forEach((p,i)=>far(p,i===1?.5:3.6,{part:i}));return best}
  return frame}
 /* no 3D on this device: the same towns, flat */
 function flat(){const c=document.createElement('canvas');$('map').prepend(c);const x=c.getContext('2d');return()=>{const r=$('map').getBoundingClientRect(),q=Math.min(2,devicePixelRatio||1);if(c.width!==Math.round(r.width*q)){c.width=Math.round(r.width*q);c.height=Math.round(r.height*q)}x.setTransform(q,0,0,q,0,0);x.clearRect(0,0,r.width,r.height)
- const H=Math.min(r.height*.72,420),W=H*.54,X=(narrow()?r.width*.5:r.width*.68)-W/2,Y=(r.height-H)*.5,P=trip(),b=bugNow(),box=(a,d,w,h,k)=>{x.fillStyle=k;x.fillRect(X+W*a,Y+H*d,W*w,H*h)};box(0,0,1,1,'#0F1312');box(.06,.04,.88,.92,'#2F6FE0')
- ;[[.12,.3,'#FFFFFF'],[.46,.22,'#A9CBFF'],[.72,.15,'#35C48D']].forEach(([d,h,k],i)=>{const g=P<3.7?0:cl((P-6.5-i*.35)/.9);if(g<=0)return;const bad=i===b&&P>8.8&&P<11.6;x.globalAlpha=g;box(bad?.18:.12,bad?d+.02:d,.76,h,bad?'#FF5A4F':k);x.globalAlpha=1;x.fillStyle='#1C2120';x.font='600 '+Math.round(H*.045)+'px Poppins,sans-serif';if(g>.9)x.fillText(PART[i],X+W*.18,Y+H*(d+h/2+.02))})}}
+ const nw=narrow(),L=nw?r.width*.14:r.width*.44,Q=nw?r.width*.86:r.width*.9,y=r.height*.5,S=now_(),X=(f)=>L+(Q-L)*f,z=nw?40:64;x.lineWidth=6;x.strokeStyle='#4A5250';x.beginPath();x.moveTo(L,y);x.lineTo(Q,y);x.stroke()
+ for(let n=0;n<4;n++){const at=[0,.5,1][S.k]-.12-n*.07,f=S.stuck?Math.max(.02,at):1;if(S.stuck){x.fillStyle='#FF9A6B';x.fillRect(X(f)-8,y-24,16,12)}}
+ ;[0,1,2].forEach((i)=>{x.fillStyle=S.bad&&i===S.k?'#E5453A':(i===S.k&&S.fixed>0&&S.fixed<8)||(!i&&S.ok0)?'#2BA876':'#3472D8';x.fillRect(X(i/2)-z/2,y-z/2,z,z);x.fillStyle='#fff';x.font='600 14px Poppins,sans-serif';x.textAlign='center';x.fillText(STOP[i],X(i/2),y+z/2+22)})}}
 /* ---------- time ---------- */
 let last=0
 let slow=0,frames=0,level=0
