@@ -159,6 +159,7 @@ html{color-scheme:dark}body{font-family:Poppins,system-ui,sans-serif}.big,#intro
 #agents{background:#1C2120;border-top:1px solid #2E3735}#af{display:block;width:100%;height:min(100svh,900px);min-height:560px;border:0}
 #sk{color:#A9CBFF;font-weight:600;font-size:16px;text-underline-offset:5px;padding:10px 4px}
 @media (max-aspect-ratio:1/1){#af{height:min(94svh,820px)}}
+#after .reach #ag{background:#1F8F63!important;color:#fff}#after .reach #ag span{color:#fff}#after .reach #ag+a{background:#272E2C!important}
 </style></head><body class="intro">
 <div id="stage"><div id="map" aria-hidden="true"><div id="veil"></div><div id="labs"></div><div id="hint"></div></div>
 <div class="top"><span>Yossi Grunwald, for Klyne &amp; Co</span><span id="eg">An example ticket.</span></div>
@@ -182,7 +183,7 @@ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)
 (()=>{'use strict'
 const $=(i)=>document.getElementById(i),RM=false,CALM=matchMedia('(prefers-reduced-motion:reduce)').matches,narrow=()=>matchMedia('(max-aspect-ratio:1/1),(max-width:820px) and (min-height:481px)').matches
 const cl=(x)=>x<0?0:x>1?1:x,seg=(t,a,b)=>cl((t-a)/(b-a)),io=(x)=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,out=(x)=>1-Math.pow(1-x,3),back=(x)=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}
-const C_={"pickup":3.6,"onit":5.52,"four":7.28,"failed":8.76,"open":10.32,"missing":11.68,"there":13.04,"shipto":15.16,"address":17.44,"connect":20.08,"test":21.88,"right":22.88,"retry":24.4,"first":26.88,"already":29.84,"hand":31.6,"ifr":33.36,"twice":34.96,"send":36.4,"again":38.04,"each":39.28,"write":41.36,"kept":43.8,"alert":45.44,"fix":48.72,"turn":50.99,"end":53.44},AT=[0,7.18,19.98,24.3,36.3,41.26,50.99,53.44]
+const C_={"pickup":3.68,"onit":5.68,"four":7.44,"failed":9.04,"open":10.56,"missing":12.2,"there":13.4,"shipto":15.76,"address":18.0,"connect":20.76,"test":22.36,"right":23.44,"retry":25.04,"first":27.44,"already":30.48,"hand":32.24,"ifr":34.08,"twice":35.6,"send":37.12,"again":38.61,"each":39.92,"write":42.0,"kept":44.44,"alert":46.24,"fix":49.52,"turn":51.79,"end":54.24},AT=[0,7.34,20.66,24.94,37.02,41.9,51.79,54.24]
 /* ---------- one support ticket: four orders failed, he only sends three ---------- */
 const LAST=6,ADDR='18 Oak Street',pick={m:-1},D={}
 /* the short text next to the picture: [from second, headline, line] */
@@ -218,7 +219,7 @@ function send(){sent=true;st=0}
 function press(){fxOn();const o=$('ok');if(!sent)send();else{st=0;FX.win()}party={at:null};o.classList.remove('boom');void o.offsetWidth;o.classList.add('boom')}
 function go(i,p,flow){fi=0;party=null;cur=i;t=0;qt=RM?99:0;sent=false;wait=0;touched=false;intro=0;document.body.classList.remove('intro');document.body.classList.toggle('end',SCENES[i].id==='z');$('intro').classList.add('off');if(p!==undefined)playing=p;if(RM){playing=false;t=SCENES[i].ok<1e8?SCENES[i].ok:3}draw();if(RM)qt=99;icon();if(!flow){at=GUIDE[i][0][0];stopAt=0;if(guided())start();else au.pause()}}
 /* seconds in the voice -> seconds in each scene */
-const GUIDE=[[[0,0],[7.18,7.18]],[[7.18,0],[19.98,12.8]],[[19.98,0],[24.3,4.32]],[[24.3,0],[36.3,12.0]],[[36.3,0],[41.26,4.96]],[[41.26,0],[50.99,9.73]],[[50.99,0],[53.44,2.45]]],SENTENCE=[5.56,7.12,8.76,10.36,11.72,13.08,15.24,17.28,19.88,22.92,24.28,26.92,29.88,31.52,33.28,36.28,39.16,40.28,41.08,45.48,48.76,50.68,52.04,53.16]
+const GUIDE=[[[0,0],[7.34,7.34]],[[7.34,0],[20.66,13.32]],[[20.66,0],[24.94,4.28]],[[24.94,0],[37.02,12.08]],[[37.02,0],[41.9,4.88]],[[41.9,0],[51.79,9.89]],[[51.79,0],[54.24,2.45]]],SENTENCE=[5.72,7.28,9.0,10.6,12.12,13.4,15.8,17.88,20.52,23.48,24.76,27.48,30.52,32.28,34.12,37.08,39.96,41.08,42.04,46.2,49.6,51.92,53.04,53.96]
 
 /* ---------- one voice from start to end; the picture follows it ---------- */
 let snd=true,busy=false,at=0,stopAt=0,pend=0,early=9,hold=false,scrubbed=false;const au=new Audio();au.preload='auto'
@@ -433,4 +434,4 @@ function step(dt){if(cur===LAST)qt+=dt;hold=follow(dt);effects();if(intro>0){int
 icon();if(RM||!intro)go(0,!RM);window.__film={W3,go,step,get s(){return{cur,t,sent,playing,wait}},pick,D,ask,draw,hands:()=>U,set t(v){t=v},pause(){playing=false;icon()},halt(){if(cur>=0&&playing){playing=false;resume();icon()}},send}
 requestAnimationFrame(tick)
 })()
-</script><script>{const f=document.getElementById('af'),S=(v)=>f.contentWindow&&f.contentWindow.postMessage({k:'see',v},'*');let on=false;const o=new IntersectionObserver((E)=>{on=E[0].isIntersecting;S(on)},{threshold:.12});o.observe(f);addEventListener('message',(e)=>{const d=e.data||{};if(e.source!==f.contentWindow)return;if(d.k==='ready')S(on);if(d.k==='play'&&window.__film)window.__film.halt()});document.getElementById('sk').addEventListener('click',(e)=>{e.preventDefault();document.getElementById('agents').scrollIntoView({behavior:'smooth'})})}</script></body></html>
+</script><script>{const f=document.getElementById('af'),K=new URLSearchParams(location.search).get('k');if(K)f.src='agents/index.html?k='+encodeURIComponent(K);const S=(v)=>f.contentWindow&&f.contentWindow.postMessage({k:'see',v},'*');let on=false;const o=new IntersectionObserver((E)=>{on=E[0].isIntersecting;S(on)},{threshold:.12});o.observe(f);addEventListener('message',(e)=>{const d=e.data||{};if(e.source!==f.contentWindow)return;if(d.k==='ready')S(on);if(d.k==='play'&&window.__film)window.__film.halt();if(d.k==='desk'&&d.on&&!document.getElementById('ag')){const n=document.querySelector('.reach'),b=document.createElement('a');b.id='ag';b.href='#agents';b.innerHTML='<b>Ask my AI agent</b><span>It calls your phone</span>';b.onclick=(x)=>{x.preventDefault();document.getElementById('agents').scrollIntoView({behavior:'smooth'});S(true);f.contentWindow.postMessage({k:'call'},'*')};n.prepend(b)}});document.getElementById('sk').addEventListener('click',(e)=>{e.preventDefault();document.getElementById('agents').scrollIntoView({behavior:'smooth'})})}</script></body></html>
